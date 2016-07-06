@@ -7,7 +7,7 @@ Sign-up with your e-mail to keep track of class notifications.
 Please use your first name as your username.
 
 
-**WEEK 1: Visual design for ux/ui game designers**
+**WEEK 1: Visual design for game designers**
 **due July 11**
 
 * Sign up for a GitHub account to turn-in homework
@@ -16,8 +16,10 @@ Please use your first name as your username.
 
 * Install Photoshop
 
-https://github.com/angelawyman/summer2016_ux/wiki/assignment_1
+assignment: https://github.com/angelawyman/summer2016_ux/wiki/assignment_1
 
+**WEEK 2:  **
+**due July 11**
 
 
 
