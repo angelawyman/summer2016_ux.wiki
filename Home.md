@@ -7,8 +7,8 @@ Sign-up with your e-mail to keep track of class notifications.
 Please use your first name as your username.
 
 
-## WEEK 1, due July 11
-## Visual design for ux designers
+## WEEK 1: Visual design for ux designers
+due July 11
 
 *Sign up for a GitHub account to turn-in homework
 
