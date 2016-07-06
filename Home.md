@@ -18,7 +18,7 @@ Please use your first name as your username.
 **due July 11**
 Assignment: https://github.com/angelawyman/summer2016_ux/wiki/assignment_1
 
-**WEEK 2:  **
+**WEEK 2:**
 
 
 
