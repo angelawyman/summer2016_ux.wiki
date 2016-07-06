@@ -19,7 +19,7 @@ Please use your first name as your username.
 assignment: https://github.com/angelawyman/summer2016_ux/wiki/assignment_1
 
 **WEEK 2:  **
-**due July 11**
+**due July 18**
 
 
 
