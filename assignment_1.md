@@ -7,9 +7,10 @@
 * how do you think UX and UI are different for game design than for apps
 * what are some other game roles?
 
-
+<br />
+<br/>
 
 ADD YOUR ENTRY BELOW HERE:
 ***
-Student: this is my response written here and look I added my name as author. ~ Angela Wyman
+EXAMPLE: this is my response written here and look I added my name as author. ~ Angela Wyman
 ***
