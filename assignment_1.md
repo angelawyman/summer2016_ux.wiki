@@ -1,8 +1,6 @@
 # Assignment 1
 
-** First read "Ux is not UI".**
-
-** <http://www.helloerik.com/ux-is-not-ui/>**
+## First read "Ux is not UI". <http://www.helloerik.com/ux-is-not-ui/>
 
 ### Now address these questions, responding in a short entry (100-150 words): 
 * write a scenario where you apply UX and UI to a hypothetical product, such as a doughnut
