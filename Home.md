@@ -1,4 +1,4 @@
-# **Welcome to the Summer 2016 Ux/Ui for Games wiki!**
+# **Welcome to the Summer 2016 UI/UX for Games wiki!**
 
 JOIN THE CLASS SLACK: https://summer2016ux.slack.com
 
