@@ -8,9 +8,8 @@
 * what are some other game roles?
 
 <br />
-<br/>
 
 ADD YOUR ENTRY BELOW HERE:
 ***
-EXAMPLE: this is my response written here and look I added my name as author. ~ Angela Wyman
+EXAMPLE: This is my response written here and look I added my name as author. ~ Angela Wyman
 ***
