@@ -1,16 +1,17 @@
 # Assignment 1
 
-First read Ux is not UI.
+## First read "Ux is not UI".
 
-`http://www.helloerik.com/ux-is-not-ui`
+## <http://www.helloerik.com/ux-is-not-ui/>
 
-Now address these questions, responding in a short entry (100-150 words): 
-
+### Now address these questions, responding in a short entry (100-150 words): 
+* write a scenario where you apply UX and UI to a hypothetical product, such as a doughnut
 * how do you think UX and UI are different for game design than for apps
+* what are some other game roles?
 
 
 
 ADD YOUR ENTRY BELOW HERE:
 ***
-Student: this is an example of a great response blah blah blah, add your responses below here (+ SIGN IT WITH YOUR NAME)
+Student: this is my response written here and look I added my name as author. ~ Angela Wyman
 ***
