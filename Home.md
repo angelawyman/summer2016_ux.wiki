@@ -18,7 +18,7 @@ Please use your first name as your username.
 
 **Due July 11** Assignment: https://github.com/angelawyman/summer2016_ux/wiki/assignment_1
 
-<br />
+
 
 **WEEK 2: Visual Design Principles and Tools for Game Designers** <br />
 **Due July 18** Assignment: https://github.com/angelawyman/summer2016_ux/wiki/assignment_2
@@ -43,16 +43,6 @@ Please use your first name as your username.
 **WEEK 6: Presentations** <br />
 **Due August 16** Assignment: https://github.com/angelawyman/summer2016_ux/wiki/assignment_6
 
-
-testing out 
-paragraphs for
-breaks
-and 
-
-other breaks
-and one more test
-<br /> to see what happens
-with all this
 
 
 
