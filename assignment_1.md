@@ -5,7 +5,7 @@
 ### Now address these questions, responding in a short entry (100-150 words): 
 * write a scenario where you apply UX and UI to a hypothetical product, such as a doughnut
 * how do you think UX and UI are different for game design than for apps
-* what are some other game roles?
+* what are some other job titles in gaming?
 
 <br />
 
