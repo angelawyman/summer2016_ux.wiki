@@ -7,7 +7,7 @@ Sign-up with your e-mail to keep track of class notifications.
 Please use your first name as your username.
 
 
-**WEEK 1: Visual design for game designers**
+**WEEK 1: Visual Design for game designers**
 
 * Sign up for a GitHub account to turn-in homework
 
