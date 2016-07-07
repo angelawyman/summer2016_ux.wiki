@@ -6,6 +6,8 @@ Sign-up with your e-mail to keep track of class notifications.
 
 Please use your first name as your username.
 
+***
+
 **WEEK 1: Intro to UX/UI for game design**
 
 * Sign up for a GitHub account to turn-in homework
