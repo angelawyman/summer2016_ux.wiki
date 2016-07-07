@@ -1,4 +1,4 @@
-# Assignment 1
+# Assignment 1 (due July 11)
 
 ## First read "Ux is not UI". <http://www.helloerik.com/ux-is-not-ui/>
 
