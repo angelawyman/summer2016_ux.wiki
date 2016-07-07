@@ -18,7 +18,7 @@ Please use your first name as your username.
 
 **Due July 11** Assignment: https://github.com/angelawyman/summer2016_ux/wiki/assignment_1
 
-
+<br />
 
 **WEEK 2: Visual Design Principles and Tools for Game Designers** <br />
 **Due July 18** Assignment: https://github.com/angelawyman/summer2016_ux/wiki/assignment_2
