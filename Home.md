@@ -41,11 +41,18 @@ Please use your first name as your username.
 <br />
 
 **WEEK 6: Presentations** <br />
-
 **Due August 16** Assignment: https://github.com/angelawyman/summer2016_ux/wiki/assignment_6
 
 
+testing out 
+paragraphs for
+breaks
+and 
 
+other breaks
+and one more test
+<br /> to see what happens
+with all this
 
 
 
