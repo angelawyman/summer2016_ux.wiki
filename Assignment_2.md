@@ -1,4 +1,4 @@
-**Visual Design Principles and Tools for Game Designers**\
+**Visual Design Principles and Tools for Game Designers**
 - Read
 - Discuss
 - Exercise
