@@ -1,0 +1,4 @@
+Read
+Discuss
+Exercise
+Assignment
